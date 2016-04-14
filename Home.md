@@ -1,6 +1,6 @@
 # BDTLib
 
-This is a BDT package written in C++ that currently depends upon ROOT, a particle physics data analysis package. It was designed to improve the momentum assignment in the CSCTF, a subsystem of a particle physics detector at the Large Hadron Collider.
+This is a BDT package written in C++ that currently depends upon ROOT, a particle physics data analysis package. It was designed to improve the momentum assignment in the CSCTF, a subsystem of a particle physics detector called the Compact Muon Solenoid at the Large Hadron Collider.
 
 ## To Do
 
