@@ -13,4 +13,5 @@ This is a BDT package written in C++ that currently depends upon ROOT, a particl
 * Where does the large(?) memory usage come from? Not sure how this compares to other algorithms.
 * Write up some intro documentation about BDTs in general
 * Test the binary classification and huber loss functions for correctness
+* Integrate custom loss functions into TMVA
 
