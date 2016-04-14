@@ -5,6 +5,7 @@ This is a BDT package written in C++ that currently depends upon ROOT, a particl
 ## To Do
 
 * Disentangle from ROOT: Need something to read/write XML besides ROOT. Make ROOT XML standalone and include it?
+* Also need to replace TMath, TRandom, etc to get rid of ROOT dependence
 * Parallelize the code
 * Change event data structure
 * Check to see if the BDT outperforms TMVA on the same dataset
