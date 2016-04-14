@@ -2,7 +2,7 @@
 
 This is a BDT package that currently depends upon ROOT, a particle physics data analysis package. It was designed to improve the momentum assignment in the CSCTF, a subsystem of a particle physics detector at the Large Hadron Collider.
 
-# To Do
+## To Do
 
 * Disentangle from ROOT: Need something to read/write XML besides ROOT. Make ROOT XML standalone and include it?
 * Parallelize the code
